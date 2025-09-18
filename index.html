@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Feira de Ciências</title>
+  <!-- Bootstrap CSS via CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-info">
+    <div class="container">
+      <a class="navbar-brand" href="#"><b>CEDUP - Feira de Ciências</b></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#">Início</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projetos">Projetos</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contato">Contato</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Banner -->
+  <header class="text-center">
+    <img src="logocedup.png" 
+         alt="Banner CEDUP" 
+         class="img-fluid w-100"
+         style="max-height: 400px; object-fit: cover;">
+  </header>
+
+  <!-- cards de projetos -->
+  <section class="container my-5" id="projetos">
+    <h2 class="text-center mb-4"><u>Projetos</u></h2>
+    <div class="row g-4">
+      
+      <!-- o primeiro dos primeiros...Projeto  -->
+      <div class="col-12 col-md-3">
+        <div class="card h-100">
+          <img src="projeto1.webp" class="card-img-top" alt="Projeto 1">
+          <div class="card-body">
+            <h5 class="card-title">Energia Sustentável com Biodigestores</h5>
+            <p class="card-text">Os alunos desenvolveram um biodigestor capaz de transformar resíduos orgânicos em biogás.</p>
+            <a href="#" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#modalProjeto1">Mais detalhes</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- talves o segundo Projeto  -->
+      <div class="col-12 col-md-3">
+        <div class="card h-100">
+          <img src="projeto2.webp" class="card-img-top" alt="Projeto 2">
+          <div class="card-body">
+            <h5 class="card-title">Purificação da Água</h5>
+            <p class="card-text">O grupo apresenta um sistema experimental de purificação de água utilizando carvão ativado e outros elementos simples.</p>
+            <a href="#" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#modalProjeto2">Mais detalhes</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- o terceiro Projeto  -->
+      <div class="col-12 col-md-3">
+        <div class="card h-100">
+          <img src="projeto3.jpg" class="card-img-top" alt="Projeto 3">
+          <div class="card-body">
+            <h5 class="card-title">A Força dos Vulcões</h5>
+            <p class="card-text">Esse projeto traz uma maquete interativa de um vulcão em erupção, feita com materiais acessíveis.</p>
+            <a href="#" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#modalProjeto3">Mais detalhes</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- o quarto Projeto -->
+      <div class="col-12 col-md-3">
+        <div class="card h-100">
+          <img src="projeto4.jpg" class="card-img-top" alt="Projeto 4">
+          <div class="card-body">
+            <h5 class="card-title">Gerador de Energia Alternativa</h5>
+            <p class="card-text">Utilizando princípios da física e da eletrônica, a dupla montou um gerador caseiro capaz de acender lâmpadas com o movimento manual.</p>
+            <a href="#" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#modalProjeto4">Mais detalhes</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Modais de cada projeto -->
+  <!-- modal do primeiro projeto -->
+  <div class="modal fade" id="modalProjeto1" tabindex="-1">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title">Energia Sustentável com Biodigestores</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body">
+          Este projeto transforma resíduos orgânicos em biogás, utilizando um biodigestor experimental feito pelos alunos. Ele pode ser aplicado em pequenas comunidades para gerar energia limpa.
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- modal do segundo projeto -->
+  <div class="modal fade" id="modalProjeto2" tabindex="-1">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title">Purificação da Água</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body">
+          O projeto utiliza carvão ativado e filtros simples para purificar água, demonstrando um método sustentável e acessível para tornar água potável em comunidades.
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- modal do terceiro projeto,receba -->
+  <div class="modal fade" id="modalProjeto3" tabindex="-1">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title">A Força dos Vulcões</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body">
+          Maquete interativa de um vulcão em erupção, feita com materiais simples, para demonstrar os efeitos e a força das erupções vulcânicas de forma educativa.
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- modal do quarto projeto,WOWWWW -->
+  <div class="modal fade" id="modalProjeto4" tabindex="-1">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title">Gerador de Energia Alternativa</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body">
+          Um gerador caseiro que acende lâmpadas utilizando movimento manual, ensinando princípios de física e eletrônica de maneira prática e divertida.
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Formulário de contato -->
+  <section class="container my-5" id="contato">
+    <h2 class="text-center mb-4">Nosso Contato!</h2>
+    <p class="text-center mb-4">(mandem suas dúvidas e sugestões)</p>
+    <form id="formContato">
+      <div class="mb-3">
+        <label for="nome" class="form-label">Nome</label>
+        <input type="text" id="nome" class="form-control" required>
+      </div>
+      <div class="mb-3">
+        <label for="email" class="form-label">E-mail</label>
+        <input type="email" id="email" class="form-control" required>
+      </div>
+      <div class="mb-3">
+        <label for="mensagem" class="form-label">Mensagem</label>
+        <textarea id="mensagem" class="form-control" rows="4" required></textarea>
+      </div>
+      <button type="submit" class="btn btn-success">Enviar</button>
+    </form>
+    <div id="alertaSucesso" class="alert alert-success mt-3 d-none">
+      Mensagem enviada com sucesso!
+    </div>
+  </section>
+
+  <!-- Bootstrap JS + Popper -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    // Mostrar alerta de sucesso ao enviar
+    document.getElementById("formContato").addEventListener("submit", function(e) {
+      e.preventDefault();
+      document.getElementById("alertaSucesso").classList.remove("d-none");
+      this.reset();
+    });
+  </script>
+</body>
+</html>
+
